@@ -1,0 +1,48 @@
+# PROGRESS.md — Kasaba Oyunu
+
+## Proje
+Feign'den esinlenen, mobil tarayıcıda çalışan, çevrim içi çok oyunculu, tamamen Türkçe sosyal çıkarım oyunu. Özgün tasarım, telifli içerik yok.
+
+## Kararlar
+- Feign'e sadık: gece/gündüz döngüsü, gece yetenekleri, gündüz tartışma ve oylama. Görev sistemi YOK.
+- İlk prototip 4-6 oyuncu, sonra artırılacak (en fazla 12).
+- Oda koduyla katılım. Roller ve kararlar sunucuda.
+- Sadece ücretsiz araçlar. Ücretli servis yok.
+- Telefon performansı ve mobil kontroller öncelikli.
+
+## Teknoloji
+Vite, Three.js, Node.js, Colyseus. Kod: GitHub. İstemci: GitHub Pages. Sunucu: Render (ücretsiz).
+
+## Prototip rolleri (ilk sürüm)
+Doktor, Polis, Dedektif, Sahtekâr, Deli
+
+## Eklenecek roller (HİÇBİRİ UNUTULMAYACAK)
+Masum/Sahtekâr olabilenler: Gözcü, Tuzakçı, Muhbir, Kışkırtıcı, İzci
+Sahtekâr: Temizleyici, Suçlayıcı
+Tarafsız: Hayatta Kalan, Seri Katil, Bombacı, Hırsız, Büyücü, Hayalet
+
+## Doğrulanacak kurallar
+Sahtekâr sayısı, kazanma koşulları, yetenek çakışma sırası, Tuzakçı/İzci/Suçlayıcı/Büyücü/Hayalet ayrıntıları.
+
+## Aşamalar
+1. Teknik plan ve mimari: YAPILIYOR
+2. Ana menü ve tasarım
+3. 3D karakter ve hareket
+4. Harita ve etkileşim
+5. Rol sistemi
+6. Toplantı ve oylama
+7. Gerçek zamanlı multiplayer
+8. Mobil testler
+9. Yayınlama
+
+## Çalışan özellikler
+Henüz yok.
+
+## Bilinen hatalar
+Yok.
+
+## Sıradaki işlem
+Proje iskeleti (klasörler ve temel dosyalar).
+
+## Yeni sohbette devam için
+Bu dosyayı ve depo bağlantısını Claude'a ver, "PROGRESS.md'ye göre devam et" de.
