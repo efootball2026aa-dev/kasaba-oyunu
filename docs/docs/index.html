@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1b1f3b">
+<title>Kasaba Oyunu</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="sahne"></canvas>
+<div class="katman">
+  <h1>Kasaba Oyunu</h1>
+  <p id="durum">Yükleniyor...</p>
+  <p class="surum">Aşama 1 · iskelet</p>
+</div>
+<script>
+setTimeout(function () {
+  var d = document.getElementById("durum");
+  if (d.textContent === "Yükleniyor...") {
+    d.textContent = "Yüklenemedi. İnternetini kontrol et veya tarayıcını güncelle.";
+    d.style.color = "#ff8a8a";
+  }
+}, 6000);
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
